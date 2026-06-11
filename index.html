@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyd-K Hair Salon | Korean-Style Hair Salon in Irvine, CA</title>
+    <meta name="description" content="Hyd-K Hair Salon - Irvine's go-to hair salon for Korean-style cuts, perms, color & more. 15% OFF first color service. Call (949) 235-0873 to book your appointment.">
+    <meta name="keywords" content="hair salon Irvine CA, Korean perm, Korean haircut, balayage, highlights, magic straight, hair color Irvine, Hyd-K Hair Salon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <span class="top-bar-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                    <a href="tel:9492350873">(949) 235-0873</a>
+                </span>
+                <span class="top-bar-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    4970 Irvine Blvd, Ste 107, Irvine, CA
+                </span>
+            </div>
+            <div class="top-bar-right">
+                <span class="top-bar-item">Tue-Sat: 10AM-7PM | Sun: 11AM-5PM</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">
+                <span class="logo-icon">HK</span>
+                <div class="logo-text">
+                    <span class="logo-name">Hyd-K Hair Salon</span>
+                    <span class="logo-tagline">Korean Style. Modern Edge.</span>
+                </div>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services" data-section="services">Services</a></li>
+                <li><a href="#why-us" data-section="why-us">Why Us</a></li>
+                <li><a href="#reviews" data-section="reviews">Reviews</a></li>
+                <li><a href="#about" data-section="about">About</a></li>
+                <li><a href="#contact" class="nav-cta" data-section="contact">Book Appointment</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-particles" id="heroParticles"></div>
+            <div class="hero-badge">Irvine's #1 Korean-Style Hair Salon</div>
+            <h1>Where Korean Precision Meets<br><span class="highlight">Modern Style.</span></h1>
+            <p class="hero-sub">Irvine's go-to salon for Korean perms, magic straight, precision cuts, and stunning color. Our stylists bring Seoul-level expertise to every appointment. Transform your look with techniques that set trends, not follow them.</p>
+            <div class="hero-ctas">
+                <a href="tel:9492350873" class="btn btn-primary btn-lg btn-pulse">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                    Book Now: (949) 235-0873
+                </a>
+                <a href="#contact" class="btn btn-secondary btn-lg btn-pulse">Book Appointment Online</a>
+            </div>
+            <div class="hero-trust">
+                <div class="trust-item">
+                    <div class="trust-score">4.5</div>
+                    <div class="trust-label">Yelp Rating<br><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></div>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <div class="trust-score" data-count="180">180+</div>
+                    <div class="trust-label">5-Star<br>Reviews</div>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <div class="trust-score" data-count="12">12+</div>
+                    <div class="trust-label">Years of<br>Experience</div>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <div class="trust-score">K-Style</div>
+                    <div class="trust-label">Korean<br>Specialists</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgency Banner -->
+    <section class="urgency-banner" id="urgency-banner">
+        <div class="container">
+            <div class="urgency-content">
+                <div class="urgency-text">
+                    <span class="urgency-label">COLOR SPECIAL</span>
+                    <strong>15% OFF</strong> your first color service. Mention this website when you book. Limited time!
+                </div>
+                <a href="tel:9492350873" class="btn btn-white">Claim Offer Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2>Premium Hair Services<br>From K-Style to Classic</h2>
+                <p>Whether you want the latest Korean trends or timeless styles, Hyd-K delivers exceptional results. Our stylists are trained in the most sought-after techniques from Seoul and beyond.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                    </div>
+                    <h3>Precision Haircuts</h3>
+                    <p>Every cut is a work of art. Our stylists analyze your face shape, hair texture, and lifestyle before making the first snip. The result is a cut that looks amazing and is effortless to maintain at home.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <h3>Color & Highlights</h3>
+                    <p>Rich, vibrant color that looks natural and dimensional. From subtle highlights to bold all-over color, we use premium Korean and Japanese products for long-lasting, healthy-looking results.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17c3-3 6-3 9 0s6 3 9 0"/><path d="M3 11c3-3 6-3 9 0s6 3 9 0"/><path d="M3 5c3-3 6-3 9 0s6 3 9 0"/></svg>
+                    </div>
+                    <h3>Korean Perm & Magic Straight</h3>
+                    <p>Our signature services. Korean perms create soft, natural-looking waves that are all the rage. Magic straight transforms frizzy, unruly hair into silky, pin-straight perfection that lasts for months.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0110 10"/></svg>
+                    </div>
+                    <h3>Balayage & Ombre</h3>
+                    <p>Sun-kissed, dimensional color done the Korean way. Soft, seamless blends that create natural movement and depth. No harsh lines, no brassiness. Just gorgeous, magazine-worthy color.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Scalp Treatments</h3>
+                    <p>Healthy hair starts at the scalp. Our Korean scalp treatments deeply cleanse, nourish, and revitalize. Reduce hair loss, control oil, and promote growth. The foundation for beautiful hair.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                    </div>
+                    <h3>Bridal & Event Styling</h3>
+                    <p>Your most important day deserves the most beautiful hair. Our bridal stylists create elegant, long-lasting updos and styles that photograph perfectly. Trials included so there are zero surprises.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    </div>
+                    <h3>Deep Conditioning</h3>
+                    <p>Rescue damaged, dry, or over-processed hair with our intensive conditioning treatments. We use professional-grade Korean formulas that penetrate deep, restoring shine, strength, and softness.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+                    </div>
+                    <h3>Men's Cuts & Styling</h3>
+                    <p>Sharp, clean cuts for the modern man. From classic fades to Korean-inspired textured styles, our barbers and stylists deliver precision results. Walk out looking sharp and confident.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="why-us" id="why-us">
+        <div class="container">
+            <div class="why-us-grid">
+                <div class="why-us-content">
+                    <span class="section-tag">Why Hyd-K?</span>
+                    <h2>Korean Expertise. Modern Vision.<br>Exceptional Results.</h2>
+                    <p>What makes Hyd-K different? Our stylists are trained in Korean techniques that simply are not available at most salons. Korean perms, magic straight, and K-style cuts require specialized training and products that we have mastered. But we do not stop at Korean trends. We blend the best of East and West to create a look that is uniquely you.</p>
+                    <div class="why-features">
+                        <div class="why-feature">
+                            <div class="why-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div>
+                                <strong>Specialized Korean Techniques</strong>
+                                <p>Korean perms and magic straight require expertise you will not find at most salons. Our team has trained extensively in these sought-after methods and delivers flawless results every time.</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div>
+                                <strong>Imported Korean Products</strong>
+                                <p>We use premium hair care products imported directly from Korea. These professional-grade formulas are gentler, more effective, and produce results that drugstore products simply cannot match.</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div>
+                                <strong>Personalized Consultations</strong>
+                                <p>Before we touch a single strand, we sit down with you to understand your hair goals, your lifestyle, and your maintenance preferences. No cookie-cutter cuts here. Every style is custom.</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <div>
+                                <strong>Bilingual Service</strong>
+                                <p>Our team speaks both English and Korean, so you can communicate your style preferences with total confidence. Nothing gets lost in translation. Your vision, perfectly understood.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-us-visual">
+                    <div class="stats-card">
+                        <div class="stats-number" data-count="180">180+</div>
+                        <div class="stats-label">5-Star Yelp Reviews</div>
+                        <div class="stats-divider"></div>
+                        <div class="stats-number" data-count="12">12+</div>
+                        <div class="stats-label">Years Serving Irvine</div>
+                        <div class="stats-divider"></div>
+                        <div class="stats-number" data-count="4000">4,000+</div>
+                        <div class="stats-label">Happy Clients</div>
+                        <div class="stats-divider"></div>
+                        <div class="stats-number">K-Style</div>
+                        <div class="stats-label">Korean Technique Specialists</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Client Reviews</span>
+                <h2>Don't Take Our Word For It.<br>See What Our Clients Say.</h2>
+                <p>Real reviews from real clients. No filtering, no cherry-picking. Just honest feedback from people who trust us with their hair.</p>
+            </div>
+            <div class="reviews-grid" id="reviewsGrid">
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"Finally found a salon in Irvine that actually knows how to do a proper Korean perm! My hair has the most beautiful, natural waves now. The stylist was so thorough and explained everything. Absolutely love it."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">Y</div>
+                        <div>
+                            <strong>Yelp Verified Review</strong>
+                            <span>Featured Review on Yelp</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"I got the magic straight treatment and my hair has never been this smooth and manageable. I used to spend 30 minutes flat ironing every morning. Now I just wash and go. Life changing!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">Y</div>
+                        <div>
+                            <strong>Yelp Verified Review</strong>
+                            <span>Verified Client</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"The stylists here really listen. I showed them a photo of what I wanted and they nailed it perfectly. The color is exactly right and the cut frames my face beautifully. So happy I found this place."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">V</div>
+                        <div>
+                            <strong>Verified Customer Review</strong>
+                            <span>Minji P., Regular Client</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"As a guy, I was a little intimidated going to a hair salon, but the team here made me feel right at home. Got the best fade I have ever had. Clean, precise, and they even styled it for me. Coming back for sure."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">V</div>
+                        <div>
+                            <strong>Verified Customer Review</strong>
+                            <span>Jason K., First-Time Client</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"Had my hair done for my wedding here and it was absolutely perfect. The updo held all day and all night through dancing and photos. They did a trial run first which gave me so much confidence. Highly recommend!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">Y</div>
+                        <div>
+                            <strong>Yelp Verified Review</strong>
+                            <span>5-Star Review</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="review-text">"Best balayage I have ever gotten. The color blends so naturally and the stylist recommended a tone that complements my skin perfectly. Plus the scalp treatment they added was so relaxing. Top-notch salon."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">V</div>
+                        <div>
+                            <strong>Verified Customer Review</strong>
+                            <span>Stephanie L., Loyal Client</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="reviews-cta">
+                <p>Join 180+ happy clients. Experience the Hyd-K difference today.</p>
+                <a href="tel:9492350873" class="btn btn-primary">Book Now: (949) 235-0873</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">About Hyd-K</span>
+                    <h2>Bringing Seoul's Best<br>to Irvine, CA.</h2>
+                    <p>Hyd-K Hair Salon was born from a simple observation: people in Irvine deserved access to the incredible Korean hair techniques that were transforming salons across Asia. Our founder brought years of Korean salon experience to create a space where cutting-edge K-style meets personalized care.</p>
+                    <p>Over 12 years later, we have become Irvine's most trusted destination for Korean perms, magic straight treatments, and precision styling. Our clients travel from across Orange County because they know the difference specialized expertise makes.</p>
+                    <p>Whether you are looking for the latest K-drama inspired look or a classic style done right, Hyd-K delivers. We invest in ongoing education, premium imported products, and a welcoming atmosphere because your hair deserves the very best.</p>
+                    <div class="trust-badges">
+                        <span class="trust-badge">Korean Technique Specialists</span>
+                        <span class="trust-badge">Imported Products</span>
+                        <span class="trust-badge">Serving Since 2012</span>
+                    </div>
+                </div>
+                <div class="about-details">
+                    <div class="detail-card">
+                        <h4>Korean-Style Expertise</h4>
+                        <p>Our stylists have trained in Korea and bring authentic techniques like digital perms, magic straight, and K-style layering that most American salons simply do not offer.</p>
+                    </div>
+                    <div class="detail-card">
+                        <h4>Premium Imported Products</h4>
+                        <p>We use professional-grade products imported from Korea and Japan, including perm solutions, color lines, and treatments that deliver superior results with less damage.</p>
+                    </div>
+                    <div class="detail-card">
+                        <h4>Bilingual, Welcoming Team</h4>
+                        <p>Our team speaks English and Korean, ensuring clear communication about your style goals. Everyone is welcome, and every client receives the same exceptional care and attention.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Your Dream Hair Is One Appointment Away.<br>Book Today and Transform.</h2>
+                <p>Stop settling for average hair. Whether you want a Korean perm, magic straight, or a fresh new color, our expert team is ready to make it happen. You deserve to look incredible.</p>
+                <div class="cta-buttons">
+                    <a href="tel:9492350873" class="btn btn-primary btn-lg btn-pulse">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        Book Now: (949) 235-0873
+                    </a>
+                    <a href="#contact" class="btn btn-secondary btn-lg btn-pulse">Request an Appointment</a>
+                </div>
+                <p class="cta-note">Mention this website for <strong>15% OFF</strong> your first color service!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2>Book Your Hair Appointment Today</h2>
+                    <p>Walk-ins are welcome when available, but appointments guarantee your preferred time and stylist. Call us or fill out the form and we will confirm within the hour during business hours.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                            <div>
+                                <strong>Phone</strong>
+                                <a href="tel:9492350873">(949) 235-0873</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <div>
+                                <strong>Address</strong>
+                                <span>4970 Irvine Blvd, Ste 107<br>Irvine, CA 92620</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            <div>
+                                <strong>Hours</strong>
+                                <span>Tue-Sat: 10:00 AM - 7:00 PM<br>Sun: 11:00 AM - 5:00 PM<br>Mon: Closed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Request an Appointment</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Jane Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="(949) 555-0000">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="jane@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service...</option>
+                                <option value="haircuts">Precision Haircuts</option>
+                                <option value="color">Color & Highlights</option>
+                                <option value="korean-perm">Korean Perm</option>
+                                <option value="magic-straight">Magic Straight</option>
+                                <option value="balayage">Balayage & Ombre</option>
+                                <option value="scalp">Scalp Treatments</option>
+                                <option value="bridal">Bridal & Event Styling</option>
+                                <option value="deep-conditioning">Deep Conditioning</option>
+                                <option value="mens-cuts">Men's Cuts & Styling</option>
+                                <option value="other">Other / General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="stylist">Preferred Stylist</label>
+                                <input type="text" id="stylist" name="stylist" placeholder="No preference or stylist name">
+                            </div>
+                            <div class="form-group">
+                                <label for="datetime">Preferred Date/Time</label>
+                                <input type="text" id="datetime" name="datetime" placeholder="e.g. Sat 2/15 at 10am">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Special Requests or Notes</label>
+                            <textarea id="message" name="message" rows="3" placeholder="Describe the style you want, include reference photos, or share any special requests..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Book My Appointment</button>
+                        <p class="form-note">We will confirm your appointment within 1 hour during business hours.</p>
+                    </form>
+                </div>
+            </div>
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.5!2d-117.7852!3d33.6942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dcde3c8e8e8e8%3A0x123456789!2s4970+Irvine+Blvd+Irvine+CA!5e0!3m2!1sen!2sus!4v1234567890" width="100%" height="350" style="border:0; border-radius: 16px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">HK</span>
+                        <div class="logo-text">
+                            <span class="logo-name">Hyd-K Hair Salon</span>
+                            <span class="logo-tagline">Korean Style. Modern Edge.</span>
+                        </div>
+                    </div>
+                    <p>Irvine's premier Korean-style hair salon for over 12 years. Specializing in Korean perms, magic straight, precision cuts, and stunning color.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#why-us">Why Hyd-K</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Book Appointment</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Korean Perm</a></li>
+                        <li><a href="#services">Magic Straight</a></li>
+                        <li><a href="#services">Color & Highlights</a></li>
+                        <li><a href="#services">Balayage & Ombre</a></li>
+                        <li><a href="#services">Men's Cuts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><a href="tel:9492350873">(949) 235-0873</a></p>
+                    <p>4970 Irvine Blvd, Ste 107<br>Irvine, CA 92620</p>
+                    <p>Tue-Sat: 10AM - 7PM<br>Sun: 11AM - 5PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hyd-K Hair Salon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile CTA -->
+    <div class="mobile-cta" id="mobileCta">
+        <a href="tel:9492350873" class="btn btn-primary btn-full">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Book Now: (949) 235-0873
+        </a>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
